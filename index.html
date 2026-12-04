@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CONVERTA · 单位换算</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232e9e5b'/><text x='16' y='23' font-size='18' text-anchor='middle' fill='white' font-family='monospace'>⇄</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><h1>CONVERTA</h1><span>UNIT CONVERSION</span></div>
+  <div class="cats" id="cats"></div>
+  <div class="card">
+    <div class="convert-row">
+      <div class="side"><label>FROM</label><input type="text" id="fromVal" value="1"><select id="fromUnit"></select></div>
+      <button class="swap" id="swap">⇄</button>
+      <div class="side"><label>TO</label><input type="text" id="toVal" readonly><select id="toUnit"></select></div>
+    </div>
+    <div class="formula" id="formula"></div>
+  </div>
+  <div class="common" id="common"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+/* CONVERTA · 绿+白 · 选择器布局 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f2f8f4;color:#1c3626;font-family:-apple-system,"Segoe UI","PingFang SC",sans-serif;min-height:100vh}
+.wrap{max-width:720px;margin:0 auto;padding:50px 24px 70px}
+.top{text-align:center;margin-bottom:30px}
+.top h1{font-family:ui-monospace,monospace;font-size:32px;font-weight:800;letter-spacing:5px;color:#2e9e5b}
+.top span{font-family:ui-monospace,monospace;font-size:9px;letter-spacing:4px;color:#7fa890}
+.cats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:26px}
+.cat{background:#fff;border:1px solid #d4e8da;padding:9px 18px;border-radius:20px;font-size:12px;color:#5c806a;cursor:pointer;transition:.2s}
+.cat:hover{border-color:#2e9e5b}
+.cat.on{background:#2e9e5b;border-color:#2e9e5b;color:#fff;font-weight:600}
+.card{background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 30px rgba(46,158,91,.1)}
+.convert-row{display:grid;grid-template-columns:1fr 50px 1fr;gap:16px;align-items:end}
+.side label{display:block;font-family:ui-monospace,monospace;font-size:9px;letter-spacing:2px;color:#7fa890;margin-bottom:8px}
+.side input{width:100%;border:2px solid #d4e8da;border-radius:10px;padding:14px;font-family:ui-monospace,monospace;font-size:22px;color:#1c3626;outline:none}
+.side input:focus{border-color:#2e9e5b}
+.side input[readonly]{background:#f2f8f4;color:#2e9e5b}
+.side select{width:100%;margin-top:10px;border:1px solid #d4e8da;border-radius:8px;padding:10px;font-size:12px;outline:none;background:#fff}
+.swap{background:#2e9e5b;color:#fff;border:0;width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;margin-bottom:4px}
+.swap:hover{background:#237a46;transform:rotate(180deg);transition:.3s}
+.formula{margin-top:24px;padding:14px;background:#f2f8f4;border-radius:8px;font-family:ui-monospace,monospace;font-size:11px;color:#5c806a;text-align:center}
+.common{margin-top:28px}
+.common h3{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:2px;color:#7fa890;margin-bottom:14px}
+.crow{display:flex;justify-content:space-between;padding:11px 16px;background:#fff;border-radius:8px;margin-bottom:8px;font-size:12px}
+.crow b{color:#2e9e5b;font-family:ui-monospace,monospace}
+@media(max-width:600px){.convert-row{grid-template-columns:1fr}.swap{margin:0 auto}}
